@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Perfectly Reminder</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1>Todo Perfectly Reminder</h1>
+        <p>シンプルなTodo管理アプリ（GitHub Pages対応）</p>
+      </header>
+
+      <section class="todo-input">
+        <input id="todoText" type="text" placeholder="やることを入力..." maxlength="120" />
+        <button id="addBtn">追加</button>
+      </section>
+
+      <section class="todo-controls">
+        <button data-filter="all" class="filter-btn is-active">すべて</button>
+        <button data-filter="active" class="filter-btn">未完了</button>
+        <button data-filter="completed" class="filter-btn">完了</button>
+        <button id="clearCompleted" class="danger">完了を削除</button>
+      </section>
+
+      <ul id="todoList" class="todo-list" aria-live="polite"></ul>
+
+      <footer class="app__footer">
+        <span id="itemsLeft">0 件の未完了タスク</span>
+      </footer>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
